@@ -2,6 +2,8 @@
 permalink: /privacy/
 ---
 
+<a href="../index.html"><img src="../assets/daifuku-top/だいふくワークス_ロゴ（文字大）背景無し.svg" width="105" alt="Daifuku Works"></a>
+
 # Pianimo プライバシーポリシー
 
 Daifuku Worksは、iPad向けピアノ練習アプリ「Pianimo」を提供しています。
