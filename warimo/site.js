@@ -1,4 +1,8 @@
-const lang=(new URLSearchParams(location.search).get("lang")||navigator.language).startsWith("ja")?"ja":"en";
+const requested=new URLSearchParams(location.search).get("lang");
+let saved;
+try{saved=localStorage.getItem("daifuku-site-language")}catch{}
+const lang=([requested,saved].find(l=>l==="ja"||l==="en")||navigator.language||"en").startsWith("ja")?"ja":"en";
+if(requested===lang){try{localStorage.setItem("daifuku-site-language",lang)}catch{}}
 document.documentElement.lang=lang;
 if(lang==="en")document.title="Warimo · "+(document.querySelector('[lang="en"] h1')?.innerText||"Bill splitting");
 for(const demo of document.querySelectorAll(".demo")){
